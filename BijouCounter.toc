@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: Bijou Counter
+## Notes: Tracks Hakkari Bijous in your inventory
+## Author: GitHub Copilot
+## Version: 1.0
+## SavedVariables: BijouCounterDB
+BijouCounter.lua
